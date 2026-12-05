@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="15" fill="#2459d3"/>
-  <path d="M9 17h9a5 5 0 0 1 5 5v23a6 6 0 0 0-6-3H9V17Zm14 5a5 5 0 0 1 5-5h9v25h-9a6 6 0 0 0-6 3" fill="none" stroke="white" stroke-width="2.8" stroke-linejoin="round"/>
-  <text x="48" y="33" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="central">2</text>
+  <rect width="64" height="64" rx="13" fill="#183456"/>
+  <g fill="none" stroke="#ffd38a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 8v26m-14-19h28M17 16l-6 11h12zm30 0-6 11h12z"/>
+    <path d="M11 27q6 8 12 0m18 0q6 8 12 0"/>
+  </g>
+  <path fill="#fff" d="M7 37q12-3 23 4v15Q20 49 7 52zm50 0q-12-3-23 4v15q10-7 23-4z"/>
 </svg>

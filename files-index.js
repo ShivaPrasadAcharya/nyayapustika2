@@ -1,14 +1,14 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-05T17:26:50.132989+00:00",
+  "generatedAt": "2026-12-06T05:41:34.143254+00:00",
   "files": [
     {
-      "path": "Files/images/अन्तरकालिन आदेश जारी नहुने (लण्ड्री ब्याग -self)1.jpg",
+      "path": "Files/images/अन्तरकालिन आदेश जारी नहुने (लण्ड्री ब्याग -self).page.1.jpg",
       "folder": "images",
-      "name": "अन्तरकालिन आदेश जारी नहुने (लण्ड्री ब्याग -self)1.jpg",
+      "name": "अन्तरकालिन आदेश जारी नहुने (लण्ड्री ब्याग -self).page.1.jpg",
       "extension": "jpg",
       "size": 610976,
-      "updatedAt": "2026-12-05T23:11:30+05:45",
-      "uploadedAt": "2026-12-05T23:11:30+05:45",
+      "updatedAt": "2026-12-06T05:41:24Z",
+      "uploadedAt": "2026-12-06T05:41:24Z",
       "remarks": ""
     },
     {

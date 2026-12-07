@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-07T15:34:19.875788+00:00",
+  "generatedAt": "2026-12-07T16:05:07.674029+00:00",
   "files": [
     {
       "path": "Files/docs/KYC विवरणमा म्याद तामेल.txt",
@@ -19,6 +19,16 @@ window.RAYA_INDEX = {
       "size": 1,
       "updatedAt": "2026-12-07T21:09:21+05:45",
       "uploadedAt": "2026-12-07T21:09:21+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/अन्तरकालिन आदेश जारी नहुने (लण्ड्री ब्याग -self).page.1.txt",
+      "folder": "docs",
+      "name": "अन्तरकालिन आदेश जारी नहुने (लण्ड्री ब्याग -self).page.1.txt",
+      "extension": "txt",
+      "size": 4049,
+      "updatedAt": "2026-12-07T21:49:56+05:45",
+      "uploadedAt": "2026-12-07T21:49:56+05:45",
       "remarks": ""
     },
     {
@@ -59,6 +69,16 @@ window.RAYA_INDEX = {
       "size": 1,
       "updatedAt": "2026-12-07T21:09:21+05:45",
       "uploadedAt": "2026-12-07T21:09:21+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/हकदैया र हदम्यादले छु्ट्टा छुट्टै विवेचना गरिएको फिराद (लेनदेन - self).txt",
+      "folder": "docs",
+      "name": "हकदैया र हदम्यादले छु्ट्टा छुट्टै विवेचना गरिएको फिराद (लेनदेन - self).txt",
+      "extension": "txt",
+      "size": 5439,
+      "updatedAt": "2026-12-07T21:49:56+05:45",
+      "uploadedAt": "2026-12-07T21:49:56+05:45",
       "remarks": ""
     },
     {

@@ -1,6 +1,66 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-07T15:23:56.316123+00:00",
+  "generatedAt": "2026-12-07T15:24:33.441032+00:00",
   "files": [
+    {
+      "path": "Files/docs/KYC विवरणमा म्याद तामेल.txt",
+      "folder": "docs",
+      "name": "KYC विवरणमा म्याद तामेल.txt",
+      "extension": "txt",
+      "size": 1,
+      "updatedAt": "2026-12-07T21:09:21+05:45",
+      "uploadedAt": "2026-12-07T21:09:21+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/अनुसूचि १३ को फारम.txt",
+      "folder": "docs",
+      "name": "अनुसूचि १३ को फारम.txt",
+      "extension": "txt",
+      "size": 1,
+      "updatedAt": "2026-12-07T21:09:21+05:45",
+      "uploadedAt": "2026-12-07T21:09:21+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/गुजारेको तारेख प्रमाणित गरी पेश गर्नू (ईश्वर श्रीमान).txt",
+      "folder": "docs",
+      "name": "गुजारेको तारेख प्रमाणित गरी पेश गर्नू (ईश्वर श्रीमान).txt",
+      "extension": "txt",
+      "size": 1,
+      "updatedAt": "2026-12-07T21:09:21+05:45",
+      "uploadedAt": "2026-12-07T21:09:21+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/तारेख गुजारेको दिनसहित मिसिलको अग्रस्थानमा राखी पेश गर्नू.txt",
+      "folder": "docs",
+      "name": "तारेख गुजारेको दिनसहित मिसिलको अग्रस्थानमा राखी पेश गर्नू.txt",
+      "extension": "txt",
+      "size": 1,
+      "updatedAt": "2026-12-07T21:09:21+05:45",
+      "uploadedAt": "2026-12-07T21:09:21+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/राहदानी र बच्चा जायजन्म बुझ्ने (बहुविवाह-ईश्वर श्रीमान).txt",
+      "folder": "docs",
+      "name": "राहदानी र बच्चा जायजन्म बुझ्ने (बहुविवाह-ईश्वर श्रीमान).txt",
+      "extension": "txt",
+      "size": 1,
+      "updatedAt": "2026-12-07T21:09:21+05:45",
+      "uploadedAt": "2026-12-07T21:09:21+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/वकपत्रको दिन किटान गरी साक्षी झिकाउनू (फौजदारी).txt",
+      "folder": "docs",
+      "name": "वकपत्रको दिन किटान गरी साक्षी झिकाउनू (फौजदारी).txt",
+      "extension": "txt",
+      "size": 1,
+      "updatedAt": "2026-12-07T21:09:21+05:45",
+      "uploadedAt": "2026-12-07T21:09:21+05:45",
+      "remarks": ""
+    },
     {
       "path": "Files/images/अन्तरकालिन आदेश जारी नहुने (लण्ड्री ब्याग -self).page.1.jpg",
       "folder": "images",

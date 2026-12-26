@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-26T11:20:06.093149+00:00",
+  "generatedAt": "2026-12-26T17:12:25.379142+00:00",
   "files": [
     {
       "path": "Files/docs/KYC विवरणमा म्याद तामेल.txt",
@@ -179,6 +179,16 @@ window.RAYA_INDEX = {
       "size": 4251,
       "updatedAt": "2026-12-07T21:50:41+05:45",
       "uploadedAt": "2026-12-07T21:50:41+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/म्याद थप आदेश विस्तृत_ इनाम सापकोटा.pdf",
+      "folder": "docs",
+      "name": "म्याद थप आदेश विस्तृत_ इनाम सापकोटा.pdf",
+      "extension": "pdf",
+      "size": 1162614,
+      "updatedAt": "2026-12-26T22:57:10+05:45",
+      "uploadedAt": "2026-12-26T22:57:10+05:45",
       "remarks": ""
     },
     {

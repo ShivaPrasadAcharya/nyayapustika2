@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-16T17:09:46.951980+00:00",
+  "generatedAt": "2026-12-26T11:20:06.093149+00:00",
   "files": [
     {
       "path": "Files/docs/KYC विवरणमा म्याद तामेल.txt",
@@ -469,6 +469,16 @@ window.RAYA_INDEX = {
       "size": 564715,
       "updatedAt": "2026-12-05T23:11:30+05:45",
       "uploadedAt": "2026-12-05T23:11:30+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/शुक्रबारको पेशीमा पेस गर्नू  19-12-2026 18.39_1.jpg",
+      "folder": "images",
+      "name": "शुक्रबारको पेशीमा पेस गर्नू  19-12-2026 18.39_1.jpg",
+      "extension": "jpg",
+      "size": 442897,
+      "updatedAt": "2026-12-26T17:04:49+05:45",
+      "uploadedAt": "2026-12-26T17:04:49+05:45",
       "remarks": ""
     },
     {

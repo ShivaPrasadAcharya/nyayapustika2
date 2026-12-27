@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-26T17:12:25.379142+00:00",
+  "generatedAt": "2026-12-27T14:00:44.969515+00:00",
   "files": [
     {
       "path": "Files/docs/KYC विवरणमा म्याद तामेल.txt",
@@ -319,6 +319,16 @@ window.RAYA_INDEX = {
       "size": 488647,
       "updatedAt": "2026-12-05T23:11:30+05:45",
       "uploadedAt": "2026-12-05T23:11:30+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/चोलेन्द्र श्रीमान उपर पक्राउ पूर्जी जारी नहुने आदेश.jpg",
+      "folder": "images",
+      "name": "चोलेन्द्र श्रीमान उपर पक्राउ पूर्जी जारी नहुने आदेश.jpg",
+      "extension": "jpg",
+      "size": 978004,
+      "updatedAt": "2026-12-27T19:45:27+05:45",
+      "uploadedAt": "2026-12-27T19:45:27+05:45",
       "remarks": ""
     },
     {

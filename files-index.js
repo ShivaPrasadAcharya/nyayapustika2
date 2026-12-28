@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-27T14:00:44.969515+00:00",
+  "generatedAt": "2026-12-28T15:38:39.679236+00:00",
   "files": [
     {
       "path": "Files/docs/KYC विवरणमा म्याद तामेल.txt",
@@ -629,6 +629,16 @@ window.RAYA_INDEX = {
       "size": 500590,
       "updatedAt": "2026-12-16T22:54:28+05:45",
       "uploadedAt": "2026-12-16T22:54:28+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/मृत्युको न्यायिक घोषणामा हुनसक्ने आदेशहरू.pdf",
+      "folder": "pdf",
+      "name": "मृत्युको न्यायिक घोषणामा हुनसक्ने आदेशहरू.pdf",
+      "extension": "pdf",
+      "size": 1245311,
+      "updatedAt": "2026-12-28T21:23:22+05:45",
+      "uploadedAt": "2026-12-28T21:23:22+05:45",
       "remarks": ""
     },
     {
